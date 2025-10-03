@@ -1,0 +1,80 @@
+*{
+    margin:0;
+}
+#mainskills{
+    background-image: url('./images/Screenshot\ 2025-10-02\ 144908.png');
+    height:100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    padding-top:8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#skill-board{
+    display: flex;
+    flex-wrap: wrap;
+    padding:2rem;
+    justify-content: center;
+}
+
+#htmlimg{
+    background-image: url('./images/Screenshot\ 2025-10-02\ 150006.png');
+}
+.imgbox{
+    width:15rem;
+    height:15rem;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;  
+}
+#cssimg{
+    background-image: url('./images/Screenshot\ 2025-10-02\ 153028.png');
+}
+
+#jsimg{
+    background-image: url('./images/Screenshot\ 2025-10-02\ 155817.png');
+}
+
+#reactimg{
+    background-image: url('./images/Screenshot\ 2025-10-02\ 155942.png');
+}
+
+.skill-box{
+    width:300px;
+    height:300px;
+    backdrop-filter: blur(200px);
+    border: 0.5px solid rgb(125, 125, 125);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    margin:10px;
+}
+
+#skills-heading{
+    max-width: fit-content;
+    white-space: nowrap;
+    overflow: hidden;
+    font-size: 4rem;
+    font-weight: 600;
+    animation: typing 4s steps(30, end) forwards, blink 0.7s step-end 4;
+    background-color: transparent;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+#javaimg{
+    background-image: url('./images/Screenshot\ 2025-10-02\ 163121.png');
+}
